@@ -1,0 +1,53 @@
+{
+  "skills": {
+    "unreal-behavior-trees": {
+      "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10",
+      "computedHash": "1f8f0f1957865f0a6945945a82987f49142930f563a86e42762993c326f9134f",
+      "installMode": "copy",
+      "skillPath": "skills/unreal/unreal-behavior-trees/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "unreal-blueprints": {
+      "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10",
+      "computedHash": "66f2a3fdbb84a7cb03dedaf12ccd04bd8bb34faaa44365754ef309cd8e990e87",
+      "installMode": "copy",
+      "skillPath": "skills/unreal/unreal-blueprints/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "unreal-cpp-gameplay": {
+      "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10",
+      "computedHash": "4ffb87898e890dea64089bc4ea6d46330304cfed7868b0c45a5d17a81ec75521",
+      "installMode": "copy",
+      "skillPath": "skills/unreal/unreal-cpp-gameplay/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "unreal-enhanced-input": {
+      "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10",
+      "computedHash": "d64dfa0e8f184dcb001cd63da0e32abfdf57e43ddd4b829afc074281275b4274",
+      "installMode": "copy",
+      "skillPath": "skills/unreal/unreal-enhanced-input/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "unreal-niagara": {
+      "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10",
+      "computedHash": "6fa44d78cc27748b0038f898191f64de8928ad20f62bff0f89393eeb15277886",
+      "installMode": "copy",
+      "skillPath": "skills/unreal/unreal-niagara/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "unreal-packaging": {
+      "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10",
+      "computedHash": "91fd71665dd298938c0a49fe7579a57c303e611d2cd800da003be3e4889532af",
+      "installMode": "copy",
+      "skillPath": "skills/unreal/unreal-packaging/SKILL.md",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
